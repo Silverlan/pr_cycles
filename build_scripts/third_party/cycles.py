@@ -107,6 +107,10 @@ def main(cycles_arch="all"):
 			# We have to disable /jumptablerdata because it can cause linker errors when building UniRender_cycles with clang.
 			args.append("-DWITH_CYCLES_JUMPTABLERDATA=OFF")
 		
+		zlib_include = get_library_include_dir("zlib")
+		args.append("-DZLIB_LIBRARY:FILEPATH=" +zlib.replace("\\", "/"))
+		args.append("-DZLIB_INCLUDE_DIR:PATH=" +zlib_include.replace("\\", "/"))
+
 		# OSL is disabled because we don't need it and it causes build errors on the GitHub runner.
 		args.append("-DWITH_CYCLES_OSL=OFF")
 
