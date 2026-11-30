@@ -1,7 +1,7 @@
 include(${CMAKE_SOURCE_DIR}/cmake/pr_common.cmake)
 
 pr_fetch_external_lib("util_ocio"               "https://github.com/Silverlan/util_ocio"             "2ba870769ae06e2da95e1bda540f9304d93384cc")
-pr_fetch_external_lib("util_raytracing"         "https://github.com/Silverlan/UniRender"             "c0f489ba6ce5ead013556b112ba6f12b185daae6")
+pr_fetch_external_lib("util_raytracing"         "https://github.com/Silverlan/UniRender"             "3ed4dd5e6abcbb503656cf54dc6453cac7b38bc3")
 pr_fetch_third_party_repository("render_raytracing"         "https://github.com/Silverlan/render_raytracing"     "0b512975929e196dce41581eaca21c6d442e9e08" "tools/render_raytracing")
 include("cmake/fetch_prebuilt_binaries.cmake")
 
