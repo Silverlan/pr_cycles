@@ -95,7 +95,7 @@ def main(cycles_arch="all"):
 	if lastBuildCommit != curCommitId:
 		args = []
 		if platform == "linux":
-			zlib = get_library_root_dir("zlib") +"build/libz.a"
+			zlib = get_library_lib_dir("zlib") +"libz.a"
 			args.append("-DWITH_CYCLES_CUDA_BINARIES=ON")
 			args.append("-DWITH_CYCLES_DEVICE_OPTIX=ON")
 			args.append("-DWITH_CYCLES_DEVICE_CUDA=ON")
