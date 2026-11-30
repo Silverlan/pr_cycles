@@ -146,6 +146,8 @@ def main(cycles_arch="all"):
 		else:
 			# Note: cycles *has* to be built with msvc on Windows because nvcc does not support
 			# any other compilers on Windows.
+			args.append("-DCMAKE_C_COMPILER=cl")
+			args.append("-DCMAKE_CXX_COMPILER=cl")
 			cmake_configure("..",generator,args)
 			cmake_build(build_config_tp)
 			cmake_build(build_config_tp,targets=["install"])
