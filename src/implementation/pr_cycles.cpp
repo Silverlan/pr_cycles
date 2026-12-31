@@ -817,7 +817,7 @@ bool PR_EXPORT pragma_attach(std::string &errMsg)
 	return true;
 }
 
-void PR_EXPORT pragma_detach(std::string &errMsg) { pragma::scenekit::set_log_handler(); }
+void PR_EXPORT pragma_detach() { pragma::scenekit::set_log_handler(); }
 
 static luabind::object g_compileCallback {};
 void PR_EXPORT pragma_terminate_lua(Lua::Interface &l)
